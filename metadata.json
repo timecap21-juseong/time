@@ -1,0 +1,7 @@
+{
+  "name": "AI 문영찬목사의 축복기도",
+  "description": "A comforting space where AI Pastor Moon Young-chan provides empathetic, biblical blessing prayers for your personal prayer requests. Experience warm pastoral care with text and voice responses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
